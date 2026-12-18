@@ -4,6 +4,8 @@ window.SITE = {
   phoneRaw: "+375296544004",
   phonePretty: "+375 29 654-40-04",
   schedule: "Ежедневно 07:00-21:00",
+  hours: "07:00-21:00",
+  hoursDay: "ежедневно",
   telegram: "https://t.me/+375296544004",
   telegramShare: "https://t.me/share/url?url=",
   viber: "viber://chat?number=%2B375296544004",

@@ -11,6 +11,7 @@
   });
   $$("[data-phone]").forEach(function (el) { el.textContent = S.phonePretty; });
   $$("[data-schedule]").forEach(function (el) { el.textContent = S.schedule; });
+  $$("[data-hours]").forEach(function (el) { el.textContent = S.hours; });
   $$("[data-ymaps]").forEach(function (a) { a.setAttribute("href", S.yandexMaps); });
 
   var taskValue = $("#taskValue");
