@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вскрытие и замена замков в Борисове - Сервис замков</title>
+<meta name="description" content="Вскрытие входных дверей, сейфов и гаражей в Борисове без повреждения. Замена замков, сердцевин и ручек. Опыт мастера более 15 лет, гарантия. Ежедневно 07:00-21:00.">
+<meta name="theme-color" content="#F5F1EA">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Вскрытие и замена замков в Борисове - Сервис замков">
+<meta property="og:description" content="Вскрытие и замена замков в Борисове без повреждения двери. Опыт мастера 15+ лет, гарантия, цена до начала работ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar__in">
+    <div class="brand">
+      <span class="brand__name" translate="no">Сервис замков</span>
+      <span class="brand__city">г. Борисов</span>
+    </div>
+    <div class="topbar__right">
+      <span class="topbar__hours" data-schedule></span>
+      <a class="btn btn--cta btn--head" data-tel aria-label="Позвонить мастеру">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+        <span data-phone></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- 2. HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Борисов и район</p>
+        <h1 class="hero__h1">Вскрытие и замена замков в Борисове без повреждения двери</h1>
+        <ul class="facts">
+          <li class="facts__item">
+            <span class="facts__k">15+ лет</span>
+            <span class="facts__v">Опыт мастера. За это время открыты тысячи дверей в Борисове.</span>
+          </li>
+          <li class="facts__item">
+            <span class="facts__k">Без царапин</span>
+            <span class="facts__v">Работаю отмычками, дверь и замок остаются целыми и рабочими.</span>
+          </li>
+          <li class="facts__item">
+            <span class="facts__k">Гарантия</span>
+            <span class="facts__v">Даю гарантию на все работы и на установленные замки.</span>
+          </li>
+          <li class="facts__item">
+            <span class="facts__k">Цена заранее</span>
+            <span class="facts__v">Стоимость называю до начала работ, в конце сумма не меняется.</span>
+          </li>
+        </ul>
+        <div class="hero__cta">
+          <a class="btn btn--cta btn--big" data-tel>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+            Позвонить сейчас
+          </a>
+          <a class="btn btn--ghost btn--big" href="#situation">Оценить по фото</a>
+        </div>
+        <p class="hero__note">Ежедневно <span data-schedule></span>. Отвечаю на звонок лично.</p>
+      </div>
+      <div class="hero__media">
+        <picture>
+          <source type="image/webp" srcset="assets/door-800.webp 800w, assets/door-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 560px">
+          <img src="assets/door.jpg" width="1400" height="933" alt="Входная металлическая дверь в квартире" loading="eager" fetchpriority="high">
+        </picture>
+        <div class="hero__badge">
+          <span class="hero__badge-k">Ежедневно</span>
+          <span class="hero__badge-v" data-schedule></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. УСЛУГИ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2">Услуги в Борисове</h2>
+        <p class="sec-head__p">Шесть направлений. По каждому работаю сам, без посредников и диспетчеров.</p>
+      </div>
+      <div class="services" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- 5. СИТУАЦИЯ + ФОРМА -->
+  <section class="section section--dark" id="situation">
+    <div class="wrap">
+      <div class="sec-head sec-head--light">
+        <h2 class="h2">Что случилось?</h2>
+        <p class="sec-head__p">Выберите ситуацию в один тап. Ниже оставьте имя и телефон, и я перезвоню.</p>
+      </div>
+      <div class="quick">
+        <div class="quick__left">
+          <fieldset class="chips">
+            <legend class="chips__legend">Тип ситуации</legend>
+            <div class="chips__grid" id="chipsGrid"></div>
+          </fieldset>
+          <div class="photo-cta">
+            <h3 class="photo-cta__h">Фото замка мастеру</h3>
+            <p class="photo-cta__p">Снимите замок и дверь на телефон и отправьте в мессенджер. По фото назову точную стоимость и что взять с собой.</p>
+            <div class="photo-cta__btns">
+              <a class="btn btn--tg" data-tg target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.5 12.4l-4.8-1.5c-1-.3-1-1 .2-1.5l18.8-7.2c.9-.3 1.6.2 1.2 2.1z"/></svg>
+                Отправить в Telegram
+              </a>
+              <a class="btn btn--viber" data-viber rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.8 2 3.2 5.3 3.2 10c0 2.7 1.2 4.9 3.3 6.4v3.3c0 .5.6.8 1 .5l2.4-1.7c.7.2 1.4.3 2.1.3 5.2 0 8.8-3.3 8.8-8S17.2 2 12 2zm0 14.2c-.8 0-1.5-.1-2.2-.3l-2 1.4v-2.6c-1.7-1.1-2.7-2.9-2.7-4.7 0-3.5 2.8-6 6.9-6s6.9 2.5 6.9 6-2.8 6.2-6.9 6.2z"/><path d="M9.4 7.6c-.3 0-.5.1-.7.3-.4.4-.7 1-.6 1.7.2 1.4 1 2.8 2.2 3.8 1 .9 2.2 1.4 3.3 1.4.6 0 1.2-.2 1.5-.6.2-.3.3-.6.2-.9l-.1-.4-1.4-.7c-.2-.1-.4 0-.5.1l-.5.6c-.1.1-.3.2-.4.1-.7-.3-1.4-.8-1.9-1.4-.4-.5-.7-1-.8-1.5 0-.2 0-.3.2-.4l.6-.3c.2-.1.2-.3.2-.4l-.4-1.1c-.1-.2-.3-.3-.5-.3z"/></svg>
+                Отправить в Viber
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="quick__right">
+          <form class="lead" id="leadForm" novalidate>
+            <h3 class="lead__h">Узнать точную стоимость за 2 минуты</h3>
+            <p class="lead__p">Заполните два поля. Перезвоню и назову цену до выезда.</p>
+            <label class="field">
+              <span class="field__label">Как вас зовут</span>
+              <input class="field__input" type="text" name="name" id="fName" placeholder="Имя" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span class="field__label">Телефон</span>
+              <input class="field__input" type="tel" name="phone" id="fPhone" placeholder="+375 (29) 000-00-00" autocomplete="tel" inputmode="tel" required>
+            </label>
+            <p class="field__row"><span class="field__label">Задача</span><span class="field__value" id="taskValue">не выбрана</span></p>
+            <input type="hidden" name="task" id="fTask" value="">
+            <button class="btn btn--cta btn--big btn--full" type="submit" id="submitBtn">Отправить заявку</button>
+            <p class="lead__status" id="leadStatus" role="status" aria-live="polite"></p>
+            <p class="legal">Нажимая кнопку, вы соглашаетесь с <a href="#privacy" class="legal__link">политикой обработки персональных данных</a>. Данные из формы использую только для связи по вашей заявке и не передаю третьим лицам. Оператор данных - Сервис замков, г. Борисов.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ДОВЕРИЕ И ПОРЯДОК РАБОТЫ -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2">Как проходит работа</h2>
+        <p class="sec-head__p">Пять шагов от звонка до оплаты. Порядок один для квартиры, сейфа и гаража.</p>
+      </div>
+      <div class="steps" id="stepsGrid"></div>
+      <div class="trust">
+        <div class="trust__media">
+          <picture>
+            <source type="image/webp" srcset="assets/tools-800.webp 800w, assets/tools-1600.webp 1600w" sizes="(max-width: 899px) 92vw, 500px">
+            <img src="assets/tools.jpg" width="1400" height="933" alt="Инструмент мастера по замкам" loading="lazy">
+          </picture>
+        </div>
+        <div class="trust__copy">
+          <h3 class="h3">Почему двери остаются целыми</h3>
+          <p class="trust__p">Основной метод - отмычки и подбор. Высверливание применяю только тогда, когда замок уже не открыть иначе, и только с вашего согласия: вы знаете, что будет происходить и сколько это стоит.</p>
+          <p class="trust__p">Перед работой проверяю право доступа: паспорт с пропиской по адресу или другой документ на квартиру, гараж или сейф. Это моя обязательная процедура, а не недоверие к вам.</p>
+          <p class="trust__p">Оплата после результата. Сначала открываю и показываю, что всё работает, потом вы платите названную сумму.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ОТЗЫВЫ -->
+  <section class="section section--muted" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2">Отзывы клиентов</h2>
+        <p class="sec-head__p">Настоящие отзывы с firmi.by и Яндекс.Карт. Ни одного выдуманного.</p>
+      </div>
+      <div class="reviews" id="reviewsGrid"></div>
+      <div class="reviews__more">
+        <a class="btn btn--outline" data-ymaps target="_blank" rel="noopener">Все 11 отзывов на Яндекс.Картах</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ГЕОГРАФИЯ -->
+  <section class="section" id="geo">
+    <div class="wrap geo">
+      <div class="geo__copy">
+        <h2 class="h2">География выезда</h2>
+        <p class="sec-head__p">Работаю по всему Борисову: центр, Печи, Заводской, Лядище, Борисовский район. Выезд ежедневно <span data-schedule></span>.</p>
+        <ul class="geo__list">
+          <li>Квартиры и дома</li>
+          <li>Офисы и сейфы</li>
+          <li>Гаражи и кооперативы</li>
+        </ul>
+        <div class="geo__btns">
+          <a class="btn btn--cta" data-tel>Позвонить мастеру</a>
+          <a class="btn btn--outline" data-ymaps target="_blank" rel="noopener">Открыть на Яндекс Картах</a>
+        </div>
+      </div>
+      <div class="geo__map">
+        <iframe src="https://maps.google.com/maps?q=54.2279,28.5050&hl=ru&z=14&output=embed" title="Карта Борисова" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. ФУТЕР -->
+  <footer class="footer" id="privacy">
+    <div class="wrap footer__in">
+      <p class="footer__line"><span class="footer__brand" translate="no">Сервис замков</span> - г. Борисов - <a class="footer__tel" data-tel><span data-phone></span></a> - <span data-schedule></span></p>
+      <p class="footer__legal">Оператор персональных данных - Сервис замков, г. Борисов. Персональные данные используются только для связи по вашей заявке и не передаются третьим лицам.</p>
+    </div>
+  </footer>
+
+</main>
+
+<!-- 3. STICKY MOBILE DOCK -->
+<div class="dock" id="dock">
+  <a class="dock__btn dock__btn--call" data-tel>Позвонить</a>
+          <a class="dock__btn dock__btn--msg" href="#situation">Фото замка</a>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
